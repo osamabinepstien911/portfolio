@@ -9,6 +9,8 @@
 
 The personal portfolio of **MD Minhaj Uddin** — a Class 11 student at Gangni Pre Cadet and High School, working toward HSC 2028. It keeps the original black-hole portfolio design and uses it to share his education, interests and learning journey.
 
+**Live site:** [osamabinepstien911.github.io/portfolio](https://osamabinepstien911.github.io/portfolio/)
+
 ---
 
 ## 🌟 Visual Tour & Interface Highlights
