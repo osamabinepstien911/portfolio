@@ -54,6 +54,18 @@ export async function onRequestPost(context) {
       );
     }
 
+    const recipient = env?.CONTACT_EMAIL || null;
+
+    if (!recipient) {
+      return new Response(
+        JSON.stringify({
+          success: false,
+          error: 'Contact email is not configured. Set CONTACT_EMAIL in the environment.',
+        }),
+        { status: 500, headers: corsHeaders }
+      );
+    }
+
     // Escape HTML to prevent XSS injection in email client
     const escapeHtml = (str) =>
       str
@@ -98,7 +110,7 @@ export async function onRequestPost(context) {
           <div class="field-label">Message Payload</div>
           <div class="message-box">${safeMessage}</div>
           <div class="footer">
-            Dispatched from Dinesh Portfolio Beacon • ${new Date().toUTCString()}
+            Dispatched from MD Minhaj Portfolio • ${new Date().toUTCString()}
           </div>
         </div>
       </body>
@@ -107,7 +119,7 @@ export async function onRequestPost(context) {
 
     const emailPayload = {
       from: 'Portfolio Contact <onboarding@resend.dev>',
-      to: ['itsdinesh036@gmail.com'],
+      to: [recipient],
       subject: `[Portfolio Inquiry] ${senderName.trim()}`,
       html: emailHtml,
       text: `Name: ${senderName}\nEmail: ${cleanEmail || 'Not provided'}\n\nMessage:\n${senderMessage}`,

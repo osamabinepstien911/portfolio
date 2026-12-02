@@ -6,51 +6,51 @@ import MaskedTitle from './MaskedTitle';
 const categories = [
   {
     id: '01',
-    tag: 'CORE UI ENGINEERING',
-    title: 'Frontend & UI Craft (Hands-On)',
-    summary: 'Responsive layouts, component structure, clean styling, and high-fidelity user experiences.',
-    telemetry: '80% Proficiency • Pixel Precision',
-    skills: ['HTML5', 'CSS3 Layouts', 'Tailwind CSS', 'Responsive UI', 'JavaScript Basics', 'React Basics']
+    tag: 'COMPUTER FOUNDATIONS',
+    title: 'Computers & Technology',
+    summary: 'Learning how hardware, software, operating systems and the internet fit together.',
+    telemetry: 'Beginner • Building Foundations',
+    skills: ['Computer Hardware', 'Operating Systems', 'Software Basics', 'Internet Basics', 'Digital Literacy', 'Everyday Technology']
   },
   {
     id: '02',
-    tag: 'AI-AUGMENTED ENGINEERING',
-    title: 'Generative AI & Prompt Design',
-    summary: 'Architecting precision prompt schemas, directing LLMs for code synthesis, and sub-second streaming.',
-    telemetry: 'Gemini API • Prompt Schemas',
-    skills: ['Prompt Engineering', 'AI-Augmented Coding', 'Google Gemini API', 'Token Streaming', 'Code Synthesis', 'Rapid Sprints']
+    tag: 'CURIOSITY & CODE',
+    title: 'Programming Exploration',
+    summary: 'Taking my first steps into logical thinking and how code brings ideas to life.',
+    telemetry: 'Exploring • One Concept at a Time',
+    skills: ['Logical Thinking', 'Programming Basics', 'How Code Works', 'Problem Solving', 'Learning by Trying', 'Asking Questions']
   },
   {
     id: '03',
-    tag: 'SYSTEM ARCHITECTURE',
-    title: 'System Design & Data Flows',
-    summary: 'Decoupled presentation layers, client-server models, RESTful contracts, and WebSocket protocols.',
-    telemetry: 'Decoupled Edge • Sub-85ms TTFB',
-    skills: ['Decoupled Architecture', 'System Design', 'RESTful APIs', 'WebSocket Flows', 'Data Contracts', 'Authentication PKCE']
+    tag: 'SPACE & SCIENCE',
+    title: 'Deep Space & Science',
+    summary: 'Fascinated by stars, planets, black holes and the science behind the universe.',
+    telemetry: 'Curious • Always Looking Up',
+    skills: ['Astronomy', 'Deep Space', 'Physics Curiosity', 'Cosmology', 'Scientific Thinking', 'Observation']
   },
   {
     id: '04',
-    tag: 'EDGE & CLOUD RUNTIMES',
-    title: 'Cloud & Edge Deployments',
-    summary: 'Edge-distributed static hosting, continuous deployment, serverless edge workers, and DNS routing.',
-    telemetry: 'Cloudflare Pages • Edge Workers',
-    skills: ['Cloudflare Pages', 'Cloudflare Workers', 'Vercel', 'Git', 'GitHub', 'CI/CD Deployments']
+    tag: 'CREATIVE EXPLORATION',
+    title: 'Digital Creativity',
+    summary: 'Exploring how visuals, sound and interaction come together in digital experiences.',
+    telemetry: 'Experimenting • Learning the Craft',
+    skills: ['Digital Creativity', 'Visual Curiosity', 'Creative Exploration', 'Design Interest', 'Imagination', 'Storytelling']
   },
   {
     id: '05',
-    tag: 'FRAMEWORKS DIRECTED WITH AI',
-    title: 'Full-Stack Frameworks',
-    summary: 'Frameworks architected and synthesized using modern AI-assisted engineering workflows.',
-    telemetry: 'AI-Accelerated • Full Stack',
-    skills: ['Next.js', 'Node.js', 'Express.js', 'Socket.io', 'MongoDB Atlas', 'PostgreSQL • Prisma']
+    tag: 'PLAY & DISCOVERY',
+    title: 'Gaming',
+    summary: 'Enjoying games, the worlds they create and the focus, strategy and teamwork behind them.',
+    telemetry: 'Player • Explorer • Team Player',
+    skills: ['Gaming', 'Strategy', 'Focus & Patience', 'Team Play', 'Fair Play', 'Different Genres']
   },
   {
     id: '06',
-    tag: 'PROBLEM SOLVING CORE',
-    title: 'Programming Foundations',
-    summary: 'Foundational computer science principles, OOP concepts, algorithm basics, and schema comprehension.',
-    telemetry: 'OOP Basics • Schema Design',
-    skills: ['Java (OOP)', 'JavaScript Foundations', 'Python Basics', 'Database Concepts', 'Data Structures Basics']
+    tag: 'LEARNING & GROWTH',
+    title: 'Study Habits & Goals',
+    summary: 'Building steady routines as a Class 11 student with HSC 2028 on the horizon.',
+    telemetry: 'Class 11 • HSC 2028',
+    skills: ['Curiosity', 'Consistency', 'Study Habits', 'Time Management', 'Asking Questions', 'HSC 2028 Goal']
   }
 ];
 

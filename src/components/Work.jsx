@@ -1,19 +1,18 @@
-
 import { useMemo, useState } from 'react';
 import ProjectModal from './ProjectModal';
 import MaskedTitle from './MaskedTitle';
 
-import chatup1 from '../assets/chatup-1.webp';
-import chatup2 from '../assets/chatup-2.webp';
+import computer1 from '../assets/explore-computer-1.jpg';
+import computer2 from '../assets/explore-computer-2.jpg';
+import computer3 from '../assets/explore-computer-3.jpg';
 
-import roast1 from '../assets/roast-1.webp';
-import roast2 from '../assets/roast-2.webp';
-import roast3 from '../assets/roast-3.webp';
+import space1 from '../assets/explore-space-1.jpg';
+import space2 from '../assets/explore-space-2.jpg';
+import space3 from '../assets/explore-space-3.jpg';
 
-import resumeMain from '../assets/resume.webp';
-import resume1 from '../assets/resume1.webp';
-import resume2 from '../assets/resume2.webp';
-import resume3 from '../assets/resume3.webp';
+import gaming1 from '../assets/explore-gaming-1.jpg';
+import gaming2 from '../assets/explore-gaming-2.jpg';
+import gaming3 from '../assets/explore-gaming-3.jpg';
 
 export default function Work() {
   const [activeProjectIndex, setActiveProjectIndex] = useState(null);
@@ -22,134 +21,138 @@ export default function Work() {
     () => [
       {
         bgClass: 'bg-3',
-        shortTitle: 'AI Resume Builder',
-        category: 'SAAS • SYSTEM ARCHITECTURE • AI DIRECTION',
-        tagline: 'AI-Powered Resume Builder & ATS Analyzer',
+        shortTitle: 'Computer & Technology',
+        category: 'LEARNING • TECHNOLOGY • CURIOSITY',
+        tagline: 'Exploring How Computers & Technology Work',
         description:
-          'A production-ready SaaS platform that transforms PDFs into ATS-optimized resumes. Architected with a decoupled model combining a Next.js edge frontend on Cloudflare Pages with an Express/PostgreSQL backend, secured by Google OAuth 2.0 and synthesized with AI pair-programming.',
+          'A personal learning journey into computers, software and the internet. I’m starting with the fundamentals—understanding hardware, operating systems and how technology shapes everyday life—before deciding where to go deeper.',
         problem:
-          'Opaque Applicant Tracking Systems (ATS) reject up to 75% of qualified resumes due to parsing mismatches. Job seekers face manual reformatting and lack real-time algorithmic guidance on keyword resonance.',
+          'Technology is everywhere, but it is easy to use it without understanding it. I want to know what is happening behind the screen rather than staying at the surface.',
         solution:
-          'Architected an edge-deployed SaaS application combining Next.js, Cloudflare Pages, and Google Gemini API. Structured the PDF parsing pipeline, semantic ATS scoring algorithms, and directed AI co-pilots to build the production codebase.',
+          'I’m approaching it from the ground up: learning core concepts, trying things myself and connecting each new idea to what I already know. No rush, just steady curiosity.',
         techStack: [
-          'Next.js',
-          'Express',
-          'PostgreSQL',
-          'Prisma',
-          'Google OAuth',
-          'Gemini API',
-          'Cloudflare Pages'
+          'Computer Hardware',
+          'Operating Systems',
+          'Internet Basics',
+          'Software Concepts',
+          'Programming Curiosity',
+          'Digital Literacy'
         ],
         features: [
-          'PDF parsing & ATS optimization',
-          'Decoupled Next.js edge frontend',
-          'Secure Google OAuth 2.0 & JWTs',
-          'Gemini AI resume enhancement'
+          'Understanding hardware and software',
+          'Learning how the internet connects us',
+          'Building confidence with digital tools',
+          'Asking questions and staying curious'
         ],
         architectureFlow: [
-          { step: '01', title: 'Edge Client', tech: 'Next.js • Cloudflare', desc: 'Static edge routing & sub-85ms asset delivery' },
-          { step: '02', title: 'Auth Gateway', tech: 'Google OAuth 2.0', desc: 'PKCE authentication with encrypted session JWTs' },
-          { step: '03', title: 'API Microservice', tech: 'Node.js • Express', desc: 'Secure PDF parsing, rate-limiting & schema validation' },
-          { step: '04', title: 'Intelligence & Store', tech: 'Gemini Flash • PostgreSQL', desc: 'Real-time ATS scoring & Prisma connection pooling' },
+          { step: '01', title: 'Observe', tech: 'Curiosity', desc: 'Noticing how technology works around me' },
+          { step: '02', title: 'Learn', tech: 'Basics', desc: 'Studying fundamental concepts step by step' },
+          { step: '03', title: 'Practice', tech: 'Hands-On', desc: 'Trying things out and learning from mistakes' },
+          { step: '04', title: 'Reflect', tech: 'Next Steps', desc: 'Deciding what to explore more deeply' }
         ],
         architectureDetails: [
-          { title: 'Decoupled Edge Performance', desc: 'Separated the presentation layer on Cloudflare Pages from the compute-intensive PDF parser, ensuring lightning-fast initial page loads and global low latency.' },
-          { title: 'Deterministic AI Prompting', desc: 'Engineered strict JSON schema prompts for Google Gemini API to eliminate hallucinations and extract structured resume data consistently.' },
-          { title: 'Enterprise Data Security', desc: 'Zero persistence of raw resumes; resumes are parsed in memory, scored, and returned with HTTP-only cryptographic session cookies.' },
+          { title: 'Start With the Basics', desc: 'I’m focusing on strong fundamentals before chasing advanced topics.' },
+          { title: 'Learn by Doing', desc: 'Small experiments and everyday use help new ideas stick.' },
+          { title: 'Keep an Open Mind', desc: 'Technology is wide; I’m exploring before choosing a specialty.' }
         ],
         metrics: [
-          { label: 'Edge TTFB', value: '< 85ms' },
-          { label: 'ATS Match Accuracy', value: '98.6%' },
-          { label: 'Avg AI Stream Time', value: '1.2s' },
-          { label: 'Security Standard', value: 'OAuth 2.0' },
+          { label: 'Stage', value: 'Beginner' },
+          { label: 'Focus', value: 'Fundamentals' },
+          { label: 'Pace', value: 'Steady' },
+          { label: 'Goal', value: 'Understanding' }
         ],
-        title: 'AI Resume Builder',
-        images: [resumeMain, resume1, resume2, resume3],
-        githubUrl: 'https://github.com/DineshS36/resume-analyser',
-        liveDemoUrl: 'https://resume-analyser.pages.dev',
-        exploreUrl: 'https://resume-analyser.pages.dev'
+        title: 'Computer & Technology',
+        images: [computer1, computer2, computer3]
       },
       {
         bgClass: 'bg-1',
-        shortTitle: 'ChatUp',
-        category: 'REAL-TIME ARCHITECTURE • FULL STACK',
-        tagline: 'Real-Time Web Chat Application',
+        shortTitle: 'Deep Space & Science',
+        category: 'SCIENCE • ASTRONOMY • CURIOSITY',
+        tagline: 'Exploring the Universe & How It Works',
         description:
-          'A modern real-time chatting platform built on full-duplex WebSocket channels. Designed the event-driven system architecture and MongoDB schemas, guiding AI code synthesis to deliver instantaneous messaging with sub-25ms response times.',
+          'A personal fascination with deep space, physics and the big questions. I enjoy reading and watching content about stars, planets, black holes and the structure of the universe, and I’m building the scientific foundation to understand more.',
         problem:
-          'Standard HTTP polling solutions generate heavy server traffic and cause delayed message delivery, breaking conversational fluidity and draining mobile device batteries.',
+          'The universe is vast and complex; every answer opens new questions about space, time and matter. It can be hard to know where to begin.',
         solution:
-          'Designed a full-duplex WebSocket communication engine with Socket.io and Express.js, architecting optimistic UI rendering, automatic connection heartbeat recovery, and persistent MongoDB chat storage.',
-        techStack: ['React', 'Node.js', 'Express.js', 'Socket.io', 'MongoDB'],
+          'I’m approaching it with steady reading, school science and curiosity—collecting ideas, asking questions and connecting them to what I learn in class.',
+        techStack: [
+          'Astronomy',
+          'Deep Space',
+          'Physics Basics',
+          'Cosmology',
+          'Scientific Thinking',
+          'Observation'
+        ],
         features: [
-          'Real-time messaging',
-          'Responsive interface',
-          'Fast communication',
-          'Modern chat experience'
+          'Following space and science topics',
+          'Connecting classroom science to the universe',
+          'Keeping a curious, questioning mindset',
+          'Learning a little more each day'
         ],
         architectureFlow: [
-          { step: '01', title: 'Reactive Client', tech: 'React • State Sync', desc: 'Instant optimistic UI updates with zero input lag' },
-          { step: '02', title: 'WebSocket Gateway', tech: 'Socket.io Cluster', desc: 'Full-duplex bidirectional channels with heartbeats' },
-          { step: '03', title: 'Event Broker', tech: 'Node.js • Express API', desc: 'Token-based socket authentication & handshake validation' },
-          { step: '04', title: 'Persistent History', tech: 'MongoDB Atlas', desc: 'Indexed conversation threads & compound sorting' },
+          { step: '01', title: 'Look Up', tech: 'Wonder', desc: 'Starting with the questions that spark my curiosity' },
+          { step: '02', title: 'Study', tech: 'Science', desc: 'Learning the principles behind the phenomena' },
+          { step: '03', title: 'Question', tech: 'Thinking', desc: 'Asking what else could be true and why' },
+          { step: '04', title: 'Explore', tech: 'Discovery', desc: 'Following the next question further into the unknown' }
         ],
         architectureDetails: [
-          { title: 'Full-Duplex Socket Engine', desc: 'Implemented bi-directional event transport that reduces server CPU load by 80% compared to traditional long-polling.' },
-          { title: 'Optimistic UI Pipeline', desc: 'Messages render instantly in the client interface before server confirmation, with rollback handlers on network interruption.' },
-          { title: 'Resilient Connection State', desc: 'Configured exponential backoff re-connection protocols for seamless message catch-up across dropped mobile connections.' },
+          { title: 'Start With Wonder', desc: 'Curiosity is the engine; the more I learn, the more there is to explore.' },
+          { title: 'Ground It in Science', desc: 'Classroom fundamentals give the big ideas a solid foundation.' },
+          { title: 'Think Long-Term', desc: 'Understanding the universe is a lifelong journey, not a finish line.' }
         ],
         metrics: [
-          { label: 'Socket Ping', value: '< 25ms' },
-          { label: 'Delivery Guarantee', value: '99.99%' },
-          { label: 'Re-connect Time', value: '< 400ms' },
-          { label: 'Data Protocol', value: 'WebSockets' },
+          { label: 'Interest', value: 'Deep Space' },
+          { label: 'Approach', value: 'Curious' },
+          { label: 'Stage', value: 'Exploring' },
+          { label: 'Mindset', value: 'Questioning' }
         ],
-        title: 'ChatUp',
-        images: [chatup1, chatup2],
-        githubUrl: 'https://github.com/DineshS36/chatup',
-        liveDemoUrl: 'https://chatup-phi.vercel.app',
-        exploreUrl: 'https://chatup-phi.vercel.app'
+        title: 'Deep Space & Science',
+        images: [space1, space2, space3]
       },
       {
         bgClass: 'bg-2',
-        shortTitle: 'AI Roast Generator',
-        category: 'APPLIED GENAI • PROMPT ARCHITECTURE',
-        tagline: 'AI-Powered Roast Generator',
+        shortTitle: 'Gaming & Digital Creativity',
+        category: 'GAMING • CREATIVITY • EXPLORATION',
+        tagline: 'Enjoying Games & Experimenting With Digital Creativity',
         description:
-          'An interactive AI web application demonstrating precision prompt engineering and sub-second token streaming. Architected multi-shot persona prompts and structured client-side stream rendering using Google Gemini API.',
+          'Gaming is one of the ways I unwind, learn and connect with others. Alongside it, I’m interested in digital creativity—how visuals, sound and interaction come together to make experiences feel alive.',
         problem:
-          'Standard LLM prompts generate generic, sterile humor. Achieving sharp, dynamic, context-aware satire requires precise multi-shot system prompt framing, input sanitization, and sub-second token streaming.',
+          'It is easy to only consume games and digital content. I want to understand the creativity behind them too, not just experience the final product.',
         solution:
-          'Architected an interactive AI web experience leveraging Gemini API with dynamic few-shot system prompts, personality archetype switching, and low-latency token streaming for high-impact comedic punchlines.',
-        techStack: ['React', 'Node.js', 'Gemini API'],
+          'I’m exploring the creative side at my own pace—paying attention to design, trying ideas and learning how digital experiences are put together.',
+        techStack: [
+          'Gaming',
+          'Digital Creativity',
+          'Visual Design Interest',
+          'Interactive Media',
+          'Imagination',
+          'Creative Exploration'
+        ],
         features: [
-          'AI-generated responses',
-          'Prompt engineering',
-          'Instant roast generation',
-          'Interactive UI'
+          'Enjoying games across different genres',
+          'Noticing how design shapes an experience',
+          'Experimenting with creative digital tools',
+          'Balancing play with learning'
         ],
         architectureFlow: [
-          { step: '01', title: 'Kinetic Client', tech: 'React • Glassmorphism', desc: 'Vibrant interactive prompt interface with real-time feedback' },
-          { step: '02', title: 'Prompt Sanitizer', tech: 'Edge Middleware', desc: 'Input validation and content moderation checks' },
-          { step: '03', title: 'Humor Engine', tech: 'Google Gemini API', desc: 'Dynamic few-shot system prompt framing with archetype tuning' },
-          { step: '04', title: 'Stream Renderer', tech: 'Chunked Stream', desc: 'Sub-second token delivery with kinetic text typing effects' },
+          { step: '01', title: 'Play', tech: 'Enjoyment', desc: 'Experiencing games and digital worlds firsthand' },
+          { step: '02', title: 'Notice', tech: 'Design', desc: 'Paying attention to how visuals and sound shape the experience' },
+          { step: '03', title: 'Imagine', tech: 'Ideas', desc: 'Thinking about what I would create with the same tools' },
+          { step: '04', title: 'Create', tech: 'Practice', desc: 'Trying small creative experiments at my own pace' }
         ],
         architectureDetails: [
-          { title: 'Multi-Shot Prompt Framing', desc: 'Curated specialized comedic personas with tailored few-shot exemplars to produce razor-sharp humor consistently.' },
-          { title: 'Sub-Second Streaming', desc: 'Configured streaming token endpoints to eliminate loading spinners and deliver punchlines character by character.' },
-          { title: 'Zero Cold-Start Latency', desc: 'Deployed on lightweight serverless edge infrastructure ensuring instantaneous response times.' },
+          { title: 'Play With Purpose', desc: 'Games can be fun and a way to learn about design, strategy and people.' },
+          { title: 'Notice the Craft', desc: 'The best experiences feel effortless because a lot of thought went into them.' },
+          { title: 'Create at My Own Pace', desc: 'There is no deadline—just curiosity and the enjoyment of making something.' }
         ],
         metrics: [
-          { label: 'First Token Latency', value: '< 620ms' },
-          { label: 'Humor Archetypes', value: '8 Modes' },
-          { label: 'Context Hit Rate', value: '100%' },
-          { label: 'FPS Performance', value: '60 FPS' },
+          { label: 'Mode', value: 'Explorer' },
+          { label: 'Focus', value: 'Creativity' },
+          { label: 'Stage', value: 'Beginner' },
+          { label: 'Spirit', value: 'Playful' }
         ],
-        title: 'AI Roast Generator',
-        images: [roast1, roast2, roast3],
-        githubUrl: 'https://github.com/DineshS36/Roasting_AI',
-        liveDemoUrl: 'https://roasting-ai.pages.dev',
-        exploreUrl: 'https://roasting-ai.pages.dev'
+        title: 'Gaming & Digital Creativity',
+        images: [gaming1, gaming2, gaming3]
       }
     ],
     []
@@ -160,7 +163,7 @@ export default function Work() {
   return (
     <section id="work" className="container work-page-section">
       <div className="gsap-reveal work-header">
-        <MaskedTitle number="2." text="Featured Work" />
+        <MaskedTitle number="2." text="Featured Explorations" />
         <div className="divider" />
       </div>
 
@@ -175,7 +178,7 @@ export default function Work() {
             onKeyDown={(e) => {
               if (e.key === 'Enter' || e.key === ' ') setActiveProjectIndex(index);
             }}
-            aria-label={`Open project: ${proj.title}`}
+            aria-label={`Open exploration: ${proj.title}`}
           >
             <div className={`project-bg ${proj.bgClass}`} />
             <div className="project-overlay" />

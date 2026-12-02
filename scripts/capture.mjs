@@ -70,7 +70,7 @@ async function run() {
   await page.screenshot({ path: path.join(OUT_DIR, '04-case-study-overview.png') });
 
   console.log('5. Capturing 05-distributed-architecture.png...');
-  const archTab = page.locator('.project-modal-tab-btn', { hasText: 'SYSTEM ARCHITECTURE' });
+  const archTab = page.locator('.project-modal-tab-btn', { hasText: 'LEARNING PATH' });
   await archTab.click();
   await page.waitForTimeout(1200);
   await page.screenshot({ path: path.join(OUT_DIR, '05-distributed-architecture.png') });

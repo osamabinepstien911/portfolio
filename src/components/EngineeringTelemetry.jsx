@@ -1,5 +1,6 @@
+import { Link } from 'react-router-dom';
 import { useAudio } from '../hooks/useAudio';
-import dineshPhoto from '../assets/MYphoto.jpeg';
+import profilePhoto from '../assets/MYphoto.jpeg';
 
 export default function EngineeringTelemetry() {
   const { playHoverSound, playClickSound } = useAudio();
@@ -10,107 +11,103 @@ export default function EngineeringTelemetry() {
       <div className="telemetry-header">
         <div className="telemetry-header-left">
           <span className="telemetry-live-dot" />
-          <span className="telemetry-hud-tag">Current Activity & Profiles</span>
+          <span className="telemetry-hud-tag">Current Activity & Interests</span>
         </div>
-        <span className="telemetry-hud-status">Active in 2026 • Open for Opportunities</span>
+        <span className="telemetry-hud-status">Learning in 2026 • Open to New Experiences</span>
       </div>
 
       {/* 3-Column Profile & Activity Grid */}
       <div className="telemetry-grid">
-        {/* Card 1: What I'm Working On */}
+        {/* Card 1: What I'm Focused On */}
         <div className="telemetry-card hoverable">
           <div className="telemetry-card-top">
             <span className="card-badge">CURRENT FOCUS</span>
             <span className="card-indicator">Active</span>
           </div>
-          <h3 className="telemetry-card-title">AI-Augmented Systems</h3>
+          <h3 className="telemetry-card-title">Learning & Exploring</h3>
           <p className="telemetry-card-text text-gray">
-            Architecting decoupled full-stack systems, designing component and API contracts, and directing generative AI co-pilots for rapid code implementation.
+            Studying in Class 11 while exploring computers, technology, deep space and science—one question at a time.
           </p>
           <div className="telemetry-meta-row text-gray">
-            <span>CORE STACK:</span>
-            <span className="meta-highlight">Next.js, Cloudflare Pages, Gemini AI, Tailwind CSS</span>
+            <span>CURRENTLY:</span>
+            <span className="meta-highlight">Class 11 • HSC 2028</span>
           </div>
         </div>
 
-        {/* Card 2: GitHub Projects */}
+        {/* Card 2: GitHub Profile */}
         <div className="telemetry-card hoverable">
           <div className="telemetry-card-top">
-            <span className="card-badge">GITHUB CODE</span>
-            <span className="card-indicator">10+ Repositories</span>
+            <span className="card-badge">GITHUB PROFILE</span>
+            <span className="card-indicator">Public</span>
           </div>
-          <h3 className="telemetry-card-title">System Architectures</h3>
+          <h3 className="telemetry-card-title">Code & Learning</h3>
           <p className="telemetry-card-text text-gray">
-            Over 10 public and private repositories—architected from concept to edge deployment, featuring ATS analyzers, WebSockets, and AI tools.
+            My corner of GitHub, where I keep this portfolio and the things I’m learning along the way.
           </p>
           <div className="telemetry-actions-list">
             <a
-              href="https://github.com/DineshS36"
+              href="https://github.com/osamabinepstien911"
               target="_blank"
               rel="noopener noreferrer"
               className="telemetry-btn hoverable"
               onMouseEnter={playHoverSound}
               onClick={playClickSound}
             >
-              <span>View GitHub Repositories</span>
+              <span>View GitHub Profile</span>
               <span className="telemetry-arrow">↗</span>
             </a>
           </div>
         </div>
 
-        {/* Card 3: LinkedIn Profile & Quick Contact */}
+        {/* Card 3: Personal Profile & Quick Contact */}
         <div className="telemetry-card telemetry-card-comms hoverable">
           <div className="telemetry-card-top">
-            <span className="card-badge">PROFESSIONAL PROFILE</span>
-            <span className="card-indicator">Open to Roles</span>
+            <span className="card-badge">PERSONAL PROFILE</span>
+            <span className="card-indicator">Student</span>
           </div>
 
-          {/* Clean LinkedIn Identity Preview */}
+          {/* Clean Identity Preview */}
           <div className="linkedin-profile-preview">
             <img
-              src={dineshPhoto}
-              alt="Dinesh S"
+              src={profilePhoto}
+              alt="MD Minhaj"
               className="linkedin-preview-avatar"
             />
             <div className="linkedin-preview-info">
               <div className="linkedin-preview-name">
-                <span>Dinesh S</span>
+                <span>MD Minhaj</span>
                 <span className="linkedin-check" title="Verified Profile">✓</span>
               </div>
               <div className="linkedin-preview-role text-gray">
-                AI-Native Developer • 4th-Year AIML
+                Class 11 Student • HSC 2028
               </div>
             </div>
           </div>
 
           <p className="telemetry-card-text text-gray" style={{ marginBottom: '1rem' }}>
-            Open for full-stack engineering roles, AI-assisted development, and modern cloud deployment projects.
+            Open to learning, collaboration and new experiences in technology and science.
           </p>
 
           <div className="telemetry-actions-list">
-            <a
-              href="https://www.linkedin.com/in/dinesh-s-173698390"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              to="/work"
               className="telemetry-btn hoverable"
               onMouseEnter={playHoverSound}
               onClick={playClickSound}
             >
-              <span>Connect on LinkedIn</span>
+              <span>Explore My Interests</span>
               <span className="telemetry-arrow">↗</span>
-            </a>
+            </Link>
 
-            <a
-              href="https://wa.me/919345380487?text=Hi%20Dinesh,%20saw%20your%20portfolio%20and%20wanted%20to%20connect!"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              to="/contact"
               className="telemetry-btn telemetry-btn-ping hoverable"
               onMouseEnter={playHoverSound}
               onClick={playClickSound}
             >
-              <span>Chat on WhatsApp</span>
+              <span>Get in Touch</span>
               <span className="telemetry-arrow">💬</span>
-            </a>
+            </Link>
           </div>
         </div>
       </div>

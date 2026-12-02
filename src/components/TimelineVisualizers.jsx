@@ -52,7 +52,7 @@ const drawMobileFlow = (ctx, width, height, { title, steps, accent = '#38bdf8' }
 };
 
 // ============================================================================
-// STAGE 01: Dec 2025 – Mar 2026 Web Foundations & Core Logic
+// STAGE 01: Class 11 Foundations
 // Clean DOM Tree Hierarchy, CSS Cascade Rule Inspector & Event Dispatcher
 // ============================================================================
 export function WebArchitectureCanvas({ isActive = true }) {
@@ -116,7 +116,7 @@ export function WebArchitectureCanvas({ isActive = true }) {
 
       if (width <= 480) {
         drawMobileFlow(ctx, width, height, {
-          title: '01 / WEB FOUNDATIONS',
+          title: '01 / WEB BASICS',
           steps: [
             ['Browser', 'renders the page'],
             ['HTML', 'defines the structure'],
@@ -183,7 +183,7 @@ export function WebArchitectureCanvas({ isActive = true }) {
 
       ctx.textAlign = 'right';
       ctx.fillStyle = '#38bdf8';
-      ctx.fillText('DOM_READY • FULL_HIERARCHY', width - 16, footerY);
+      ctx.fillText('LEARNING • HOW THE WEB FITS TOGETHER', width - 16, footerY);
     };
 
     render();
@@ -198,8 +198,8 @@ export function WebArchitectureCanvas({ isActive = true }) {
 }
 
 // ============================================================================
-// STAGE 02: June 2026 (5-Day Sprint)
-// ChatUp Full-Duplex WebSocket Message Stream & MongoDB Persistence
+// STAGE 02: Everyday Technology
+// How Browsers, Networks and Servers Exchange Information
 // ============================================================================
 export function ChatUpSocketStreamCanvas({ isActive = true }) {
   const canvasRef = useRef(null);
@@ -236,10 +236,10 @@ export function ChatUpSocketStreamCanvas({ isActive = true }) {
     ro.observe(parent);
 
     const chatLogs = [
-      { user: 'CLIENT', text: 'emit("chat:send", payload)', ping: '14ms', type: 'in' },
-      { user: 'SOCKET.IO', text: 'ack: 200 • broadcast("room:sync")', ping: '18ms', type: 'system' },
-      { user: 'CLIENT_2', text: 'on("chat:sync") • rendered 0-lag', ping: '16ms', type: 'out' },
-      { user: 'MONGODB', text: 'db.messages.insertOne() • saved', ping: '22ms', type: 'db' }
+      { user: 'BROWSER', text: 'sends a request to a server', ping: 'step 1', type: 'in' },
+      { user: 'NETWORK', text: 'carries data between devices', ping: 'step 2', type: 'system' },
+      { user: 'SERVER', text: 'processes and responds', ping: 'step 3', type: 'out' },
+      { user: 'BROWSER', text: 'renders the result for the user', ping: 'step 4', type: 'db' }
     ];
 
     const render = () => {
@@ -249,13 +249,13 @@ export function ChatUpSocketStreamCanvas({ isActive = true }) {
 
       if (width <= 480) {
         drawMobileFlow(ctx, width, height, {
-          title: '02 / REAL-TIME CHAT',
+          title: '02 / HOW DEVICES CONNECT',
           accent: '#10b981',
           steps: [
-            ['Sender', 'emits a chat message'],
-            ['Socket.IO', 'routes to the room'],
-            ['Other clients', 'receive the update'],
-            ['MongoDB', 'stores the message']
+            ['Browser', 'sends a request'],
+            ['Network', 'carries the data'],
+            ['Server', 'processes and responds'],
+            ['Browser', 'shows the result']
           ]
         });
         return;
@@ -271,11 +271,11 @@ export function ChatUpSocketStreamCanvas({ isActive = true }) {
       ctx.font = '9px "Space Mono", monospace';
       ctx.fillStyle = '#ffffff';
       ctx.textAlign = 'left';
-      ctx.fillText('CHANNEL: #realtime-chatup', 28, headerY + 18);
+      ctx.fillText('NETWORK: HOW DEVICES CONNECT', 28, headerY + 18);
 
       ctx.fillStyle = '#10b981';
       ctx.textAlign = 'right';
-      ctx.fillText('RTT: 16MS • FULL-DUPLEX ACTIVE', width - 28, headerY + 18);
+      ctx.fillText('STATUS: LEARNING THE FLOW', width - 28, headerY + 18);
 
       // 2. Clean Message Cards (No loading or jumpy highlights)
       const baseY = 56;
@@ -321,11 +321,11 @@ export function ChatUpSocketStreamCanvas({ isActive = true }) {
       ctx.font = '8px "Space Mono", monospace';
       ctx.fillStyle = '#888888';
       ctx.textAlign = 'left';
-      ctx.fillText('SOCKET.IO EVENT BUS • CONNECTED', 16, pipeY + 14);
+      ctx.fillText('REQUEST • RESPONSE • RENDER', 16, pipeY + 14);
 
       ctx.textAlign = 'right';
       ctx.fillStyle = 'rgba(255, 255, 255, 0.5)';
-      ctx.fillText('SUB-25MS LATENCY VERIFIED', width - 16, pipeY + 14);
+      ctx.fillText('CONCEPTS, NOT A DEPLOYED PROJECT', width - 16, pipeY + 14);
     };
 
     render();
@@ -378,11 +378,11 @@ export function RoastingAITokenStreamCanvas({ isActive = true }) {
     ro.observe(parent);
 
     const roastQuotes = [
-      'Your code has more unhandled promises than a politician.',
-      'That nested loop is deeper than the Mariana Trench.',
-      'Even your linter gave up and closed the file.',
-      'Running on 99% prayers and 1% console.log().',
-      'Your git commits read like a dramatic thriller novel.'
+      'Every big idea starts with a small question.',
+      'The universe is vast, and every answer opens a new question.',
+      'Learning is a journey, not a race.',
+      'Small steps every day add up to real understanding.',
+      'Stay curious, stay patient, stay kind.'
     ];
 
     let frame = 0;
@@ -395,13 +395,13 @@ export function RoastingAITokenStreamCanvas({ isActive = true }) {
 
       if (width <= 480) {
         drawMobileFlow(ctx, width, height, {
-          title: '03 / GENERATIVE AI',
+          title: '03 / LEARNING NOTES',
           accent: '#818cf8',
           steps: [
-            ['User prompt', 'sets the request'],
-            ['Gemini API', 'generates tokens'],
-            ['Stream', 'sends tokens live'],
-            ['React UI', 'renders the reply']
+            ['Question', 'sparks curiosity'],
+            ['Reading', 'adds context'],
+            ['Reflection', 'connects ideas'],
+            ['Next question', 'keeps it going']
           ]
         });
         return;
@@ -417,14 +417,14 @@ export function RoastingAITokenStreamCanvas({ isActive = true }) {
       ctx.font = '9px "Space Mono", monospace';
       ctx.fillStyle = '#ffffff';
       ctx.textAlign = 'left';
-      ctx.fillText('MODEL: GOOGLE GEMINI API', 28, headerY + 18);
+      ctx.fillText('NOTEBOOK: LEARNING REFLECTIONS', 28, headerY + 18);
 
       ctx.fillStyle = '#818cf8';
-      ctx.fillText('[SARCASTIC_DEV]', Math.min(185, width * 0.45), headerY + 18);
+      ctx.fillText('[MINDSET]', Math.min(185, width * 0.45), headerY + 18);
 
       ctx.fillStyle = '#10b981';
       ctx.textAlign = 'right';
-      ctx.fillText('TTFB: < 540MS', width - 28, headerY + 18);
+      ctx.fillText('MODE: CURIOUS', width - 28, headerY + 18);
 
       // 2. Streaming Output Window
       const streamWindowY = 54;
@@ -440,7 +440,7 @@ export function RoastingAITokenStreamCanvas({ isActive = true }) {
       ctx.font = '8px "Space Mono", monospace';
       ctx.fillStyle = '#777777';
       ctx.textAlign = 'left';
-      ctx.fillText('STREAM BUFFER • REAL-TIME TOKEN GENERATOR', 26, streamWindowY + 15);
+      ctx.fillText('LEARNING LOG • THOUGHTS IN PROGRESS', 26, streamWindowY + 15);
 
       const activeRoastIdx = Math.floor(frame / 240) % roastQuotes.length;
       const fullText = roastQuotes[activeRoastIdx];
@@ -479,7 +479,7 @@ export function RoastingAITokenStreamCanvas({ isActive = true }) {
       ctx.font = '8.5px "Space Mono", monospace';
       ctx.fillStyle = '#888888';
       ctx.textAlign = 'left';
-      ctx.fillText('THROUGHPUT: ~84 TOKENS/SEC', 16, footerY);
+      ctx.fillText('PACE: ONE IDEA AT A TIME', 16, footerY);
 
       // Clean static indicator instead of looping loading bar
       const barW = Math.max(60, width - 320);
@@ -490,7 +490,7 @@ export function RoastingAITokenStreamCanvas({ isActive = true }) {
 
       ctx.fillStyle = '#10b981';
       ctx.textAlign = 'right';
-      ctx.fillText('STATUS: STREAMING', width - 16, footerY);
+      ctx.fillText('STATUS: LEARNING', width - 16, footerY);
     };
 
     render();
@@ -505,8 +505,8 @@ export function RoastingAITokenStreamCanvas({ isActive = true }) {
 }
 
 // ============================================================================
-// STAGE 04: 2026 Production SaaS
-// AI Resume Builder: Decoupled Cloudflare Edge + Gemini ATS Parser (98.4%)
+// STAGE 04: HSC 2028 & Beyond
+// Learning Roadmap, Focus Areas & the Road Ahead
 // ============================================================================
 export function EdgeResumeATSParserCanvas({ isActive = true }) {
   const canvasRef = useRef(null);
@@ -543,10 +543,10 @@ export function EdgeResumeATSParserCanvas({ isActive = true }) {
     ro.observe(parent);
 
     const scanCategories = [
-      { name: 'KEYWORDS (React, Node, SQL)', score: 98 },
-      { name: 'STRUCTURE (ATS Formatted)', score: 100 },
-      { name: 'IMPACT METRICS (Quantified)', score: 96 },
-      { name: 'SECURITY (Google OAuth PKCE)', score: 100 }
+      { name: 'COMPUTERS & TECHNOLOGY', score: 100 },
+      { name: 'DEEP SPACE & SCIENCE', score: 100 },
+      { name: 'GAMING & DIGITAL CREATIVITY', score: 100 },
+      { name: 'CLASS 11 • HSC 2028', score: 100 }
     ];
 
     const render = () => {
@@ -556,13 +556,13 @@ export function EdgeResumeATSParserCanvas({ isActive = true }) {
 
       if (width <= 480) {
         drawMobileFlow(ctx, width, height, {
-          title: '04 / RESUME BUILDER',
+          title: '04 / LOOKING AHEAD',
           accent: '#10b981',
           steps: [
-            ['Resume upload', 'starts the analysis'],
-            ['ATS parser', 'extracts key sections'],
-            ['Gemini AI', 'scores and suggests'],
-            ['Cloudflare Edge', 'returns the result']
+            ['Class 11', 'the current chapter'],
+            ['HSC 2028', 'the next milestone'],
+            ['Curiosity', 'keeps me moving'],
+            ['Future', 'open to possibilities']
           ]
         });
         return;
@@ -578,14 +578,14 @@ export function EdgeResumeATSParserCanvas({ isActive = true }) {
       ctx.font = '9px "Space Mono", monospace';
       ctx.fillStyle = '#ffffff';
       ctx.textAlign = 'left';
-      ctx.fillText('EDGE: CLOUDFLARE PAGES', 28, headerY + 18);
+      ctx.fillText('ROADMAP: CLASS 11 → HSC 2028', 28, headerY + 18);
 
       ctx.fillStyle = '#10b981';
-      ctx.fillText('AUTH: OAUTH 2.0 PKCE', Math.min(170, width * 0.45), headerY + 18);
+      ctx.fillText('FOCUS: FOUNDATIONS', Math.min(170, width * 0.45), headerY + 18);
 
       ctx.textAlign = 'right';
       ctx.fillStyle = 'rgba(255, 255, 255, 0.7)';
-      ctx.fillText('POSTGRESQL', width - 28, headerY + 18);
+      ctx.fillText('IN PROGRESS', width - 28, headerY + 18);
 
       // 2. Clean ATS Parser Scoring Pane (No moving laser scanner line)
       const scanCardY = 54;
@@ -610,14 +610,14 @@ export function EdgeResumeATSParserCanvas({ isActive = true }) {
         ctx.textAlign = 'right';
         ctx.fillStyle = '#ffffff';
         const rightLimit = width > 340 ? width - 105 : width - 75;
-        ctx.fillText(`${cat.score}%`, rightLimit, y);
+        ctx.fillText('ACTIVE', rightLimit, y);
 
         // Progress bar
         const barW = Math.max(60, rightLimit - 30);
         ctx.fillStyle = 'rgba(255, 255, 255, 0.1)';
         ctx.fillRect(28, y + 4, barW, 4);
 
-        const fillW = (cat.score / 100) * barW;
+        const fillW = barW;
         ctx.fillStyle = '#38bdf8';
         ctx.fillRect(28, y + 4, fillW, 4);
       });
@@ -635,7 +635,7 @@ export function EdgeResumeATSParserCanvas({ isActive = true }) {
         ctx.stroke();
 
         const startAngle = -Math.PI / 2;
-        const scoreProgress = 0.984; // 98.4%
+        const scoreProgress = 1; // Full ring: the road ahead
         ctx.beginPath();
         ctx.arc(gaugeX, gaugeY, gaugeRadius, startAngle, startAngle + Math.PI * 2 * scoreProgress);
         ctx.strokeStyle = '#10b981';
@@ -646,11 +646,11 @@ export function EdgeResumeATSParserCanvas({ isActive = true }) {
         ctx.fillStyle = '#ffffff';
         ctx.textAlign = 'center';
         ctx.textBaseline = 'middle';
-        ctx.fillText('98.4%', gaugeX, gaugeY - 3);
+        ctx.fillText('2028', gaugeX, gaugeY - 3);
 
         ctx.font = '6.5px "Space Mono", monospace';
         ctx.fillStyle = '#888888';
-        ctx.fillText('ATS SCORE', gaugeX, gaugeY + 9);
+        ctx.fillText('HSC GOAL', gaugeX, gaugeY + 9);
       }
 
       // 3. Clean Architecture Status Footer
@@ -659,11 +659,11 @@ export function EdgeResumeATSParserCanvas({ isActive = true }) {
       ctx.fillStyle = '#888888';
       ctx.textAlign = 'left';
       ctx.textBaseline = 'alphabetic';
-      ctx.fillText('LATENCY: 74MS TTFB • ZERO PERSISTENCE OF RAW PDFS', 16, footerY);
+      ctx.fillText('STATUS: LEARNING • BUILDING FOUNDATIONS', 16, footerY);
 
       ctx.textAlign = 'right';
       ctx.fillStyle = '#10b981';
-      ctx.fillText('VERIFIED', width - 16, footerY);
+      ctx.fillText('IN PROGRESS', width - 16, footerY);
     };
 
     render();

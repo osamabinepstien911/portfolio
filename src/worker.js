@@ -57,6 +57,18 @@ export default {
           );
         }
 
+        const recipient = env?.CONTACT_EMAIL || null;
+
+        if (!recipient) {
+          return new Response(
+            JSON.stringify({
+              success: false,
+              error: 'Contact email is not configured. Set CONTACT_EMAIL in the environment.',
+            }),
+            { status: 500, headers: { 'Content-Type': 'application/json' } }
+          );
+        }
+
         const cleanEmail =
           senderEmail && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(senderEmail.trim())
             ? senderEmail.trim()
@@ -105,7 +117,7 @@ export default {
               <div class="field-label">Message Payload</div>
               <div class="message-box">${safeMessage}</div>
               <div class="footer">
-                Dispatched from Dinesh Portfolio Beacon • ${new Date().toUTCString()}
+                Dispatched from MD Minhaj Portfolio • ${new Date().toUTCString()}
               </div>
             </div>
           </body>
@@ -114,7 +126,7 @@ export default {
 
         const emailPayload = {
           from: 'Portfolio Contact <onboarding@resend.dev>',
-          to: ['itsdinesh036@gmail.com'],
+          to: [recipient],
           subject: `[Portfolio Inquiry] ${senderName.trim()}`,
           html: emailHtml,
           text: `Name: ${senderName}\nEmail: ${cleanEmail || 'Not provided'}\n\nMessage:\n${senderMessage}`,
@@ -176,23 +188,23 @@ export default {
 
       const defaultStats = {
         success: true,
-        public_repos: 14,
-        followers: 2,
-        latest_repo: 'resume-analyser',
-        latest_repo_desc: 'AI-Powered Resume Builder & ATS Analyzer',
+        public_repos: 1,
+        followers: 0,
+        latest_repo: 'portfolio',
+        latest_repo_desc: 'Personal portfolio',
         latest_pushed_at: new Date().toISOString(),
         status: 'online',
       };
 
       try {
         const ghHeaders = {
-          'User-Agent': 'Dinesh-Portfolio-Cloudflare-Worker/1.0',
+          'User-Agent': 'MD-Minhaj-Portfolio-Cloudflare-Worker/1.0',
           Accept: 'application/vnd.github.v3+json',
         };
 
         const [userRes, reposRes] = await Promise.all([
-          fetch('https://api.github.com/users/DineshS36', { headers: ghHeaders }),
-          fetch('https://api.github.com/users/DineshS36/repos?sort=pushed&per_page=1', {
+          fetch('https://api.github.com/users/osamabinepstien911', { headers: ghHeaders }),
+          fetch('https://api.github.com/users/osamabinepstien911/repos?sort=pushed&per_page=1', {
             headers: ghHeaders,
           }),
         ]);

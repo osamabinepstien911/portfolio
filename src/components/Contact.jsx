@@ -13,7 +13,6 @@ export default function Contact() {
     senderMessage: ''
   });
   const [statusMsg, setStatusMsg] = useState('');
-  const [copied, setCopied] = useState(false);
 
   // Flight sequence state: 'idle' | 'launching' | 'sent'
   const [sendState, setSendState] = useState('idle');
@@ -45,11 +44,13 @@ export default function Contact() {
     monolithRef.current.style.setProperty('--mouse-y', `${y}px`);
   };
 
-  const handleCopyEmail = () => {
+  const handleSayHello = () => {
     playClickSound();
-    navigator.clipboard.writeText('itsdinesh036@gmail.com');
-    setCopied(true);
-    setTimeout(() => setCopied(false), 2400);
+    const nameField = document.getElementById('sender-name');
+    if (nameField) {
+      nameField.focus();
+      nameField.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
   };
 
   const handleFormSubmit = (e) => {
@@ -142,7 +143,7 @@ export default function Contact() {
             <div className="divider centered" />
 
             <p className="contact-lead centered text-gray">
-              Have a project idea, a full-stack challenge, or an engineering opportunity to discuss? Send a direct message below.
+              Have a question, a thought about technology or space, or just want to say hello? Send a direct message below.
             </p>
           </div>
 
@@ -363,7 +364,7 @@ export default function Contact() {
                     <textarea
                       id="sender-message"
                       className="field-input field-textarea hoverable"
-                      placeholder="Describe your project, timeline, or engineering goals..."
+                      placeholder="Share what's on your mind..."
                       rows={4}
                       value={formData.senderMessage}
                       onFocus={playHoverSound}
@@ -395,22 +396,22 @@ export default function Contact() {
           <div className="direct-comms-deck gsap-reveal font-mono">
             <div className="comms-capsule">
               <div className="comms-channel-info">
-                <span className="comms-tag text-gray">My Email:</span>
-                <span className="comms-email">itsdinesh036@gmail.com</span>
+                <span className="comms-tag text-gray">Contact:</span>
+                <span className="comms-email">Use the form above</span>
               </div>
 
               <button
                 type="button"
-                onClick={handleCopyEmail}
+                onClick={handleSayHello}
                 onMouseEnter={playHoverSound}
                 className="copy-signal-btn hoverable"
               >
-                {copied ? '✓ Copied' : 'Copy Email'}
+                Say Hello
               </button>
             </div>
 
             <div className="orbit-availability-tag text-gray">
-              <span>Available for new projects & opportunities</span>
+              <span>Open to learning, collaboration & new experiences</span>
             </div>
           </div>
         </div>

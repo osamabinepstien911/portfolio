@@ -103,7 +103,7 @@ export default function ProjectModal({ open, onClose, project }) {
       ref={overlayRef}
       role="dialog"
       aria-modal="true"
-      aria-label={`${project.title} case study`}
+      aria-label={`${project.title} details`}
       data-lenis-prevent="true"
       onWheel={(e) => e.stopPropagation()}
       onTouchMove={(e) => e.stopPropagation()}
@@ -156,7 +156,7 @@ export default function ProjectModal({ open, onClose, project }) {
             onClick={() => setActiveTab('architecture')}
           >
             <span className="tab-number">02</span>
-            <span className="tab-label">SYSTEM ARCHITECTURE</span>
+            <span className="tab-label">LEARNING PATH</span>
           </button>
           <button
             type="button"
@@ -164,7 +164,7 @@ export default function ProjectModal({ open, onClose, project }) {
             onClick={() => setActiveTab('prototype')}
           >
             <span className="tab-number">03</span>
-            <span className="tab-label">LIVE PROTOTYPE</span>
+            <span className="tab-label">CURRENT STATUS</span>
           </button>
         </div>
 
@@ -224,7 +224,7 @@ export default function ProjectModal({ open, onClose, project }) {
               {project.problem && (
                 <div className="case-study-callout-card">
                   <div className="callout-header font-mono uppercase">
-                    <span className="callout-glow-dot"></span> The Engineering Challenge
+                    <span className="callout-glow-dot"></span> What Draws Me In
                   </div>
                   <p className="callout-text">{project.problem}</p>
                 </div>
@@ -236,7 +236,7 @@ export default function ProjectModal({ open, onClose, project }) {
 
               {features?.length ? (
                 <div className="project-modal-section">
-                  <p className="project-modal-section-title font-mono uppercase">Core Capabilities</p>
+                  <p className="project-modal-section-title font-mono uppercase">What I'm Learning</p>
                   <ul className="project-modal-list">
                     {features.map((f) => (
                       <li key={f}>{f}</li>
@@ -247,7 +247,7 @@ export default function ProjectModal({ open, onClose, project }) {
 
               {techStack?.length ? (
                 <div className="project-modal-section">
-                  <p className="project-modal-section-title font-mono uppercase">Technologies & Tools</p>
+                  <p className="project-modal-section-title font-mono uppercase">Topics & Tools</p>
                   <div className="project-modal-pills">
                     {techStack.map((t) => (
                       <span key={t} className="project-modal-pill">
@@ -286,7 +286,7 @@ export default function ProjectModal({ open, onClose, project }) {
                   className="project-modal-action-btn hoverable font-mono uppercase secondary-btn"
                   onClick={() => setActiveTab('architecture')}
                 >
-                  View Architecture →
+                  View Learning Path →
                 </button>
               </div>
             </div>
@@ -299,10 +299,10 @@ export default function ProjectModal({ open, onClose, project }) {
             {/* 1. Interactive Visual Pipeline Diagram */}
             <div className="case-study-section">
               <div className="case-study-section-header">
-                <span className="section-badge font-mono uppercase">01 • Pipeline Flow</span>
-                <h4 className="case-study-heading">Decoupled Distributed Architecture</h4>
+                <span className="section-badge font-mono uppercase">01 • Learning Flow</span>
+                <h4 className="case-study-heading">A Step-by-Step Learning Path</h4>
                 <p className="case-study-subheading text-gray">
-                  Data flow and security boundary isolation from edge network delivery down to asynchronous processing models.
+                  How I’m approaching this topic, from first curiosity to the next question.
                 </p>
               </div>
 
@@ -331,8 +331,8 @@ export default function ProjectModal({ open, onClose, project }) {
             {/* 2. Key Technical Decisions */}
             <div className="case-study-section">
               <div className="case-study-section-header">
-                <span className="section-badge font-mono uppercase">02 • Engineering Strategy</span>
-                <h4 className="case-study-heading">Architectural Decisions & Trade-Offs</h4>
+                <span className="section-badge font-mono uppercase">02 • Approach</span>
+                <h4 className="case-study-heading">Principles I’m Following</h4>
               </div>
 
               <div className="architecture-decisions-grid">
@@ -346,9 +346,9 @@ export default function ProjectModal({ open, onClose, project }) {
                   ))
                 ) : (
                   <div className="decision-card">
-                    <h5 className="decision-card-title uppercase font-mono">Decoupled Client & Microservice Boundary</h5>
+                    <h5 className="decision-card-title uppercase font-mono">One Step at a Time</h5>
                     <p className="decision-card-desc text-gray">
-                      Separated static presentation assets from data parsing APIs, reducing bundle sizes and optimizing client TTFB.
+                      Keeping the process simple: learn the basics, try them out, and build from there.
                     </p>
                   </div>
                 )}
@@ -359,8 +359,8 @@ export default function ProjectModal({ open, onClose, project }) {
             {metrics.length > 0 && (
               <div className="case-study-section">
                 <div className="case-study-section-header">
-                  <span className="section-badge font-mono uppercase">03 • Verification</span>
-                  <h4 className="case-study-heading">Observed System Benchmarks</h4>
+                  <span className="section-badge font-mono uppercase">03 • Current Stage</span>
+                  <h4 className="case-study-heading">Where I Am Right Now</h4>
                 </div>
 
                 <div className="metrics-tiles-grid">
@@ -392,7 +392,7 @@ export default function ProjectModal({ open, onClose, project }) {
                   <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
                   <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
                 </svg>
-                <span className="address-text">{exploreUrl || 'https://production-preview.internal'}</span>
+                <span className="address-text">{exploreUrl || 'personal learning journal'}</span>
               </div>
 
               <div className="prototype-controls">
@@ -444,7 +444,7 @@ export default function ProjectModal({ open, onClose, project }) {
                 </>
               ) : (
                 <div className="prototype-empty-state">
-                  <p className="font-mono uppercase text-gray">Production environment undergoing private deployment.</p>
+                  <p className="font-mono uppercase text-gray">This is a personal learning journey — there’s no live project to preview yet.</p>
                   {githubUrl && (
                     <a
                       href={githubUrl}

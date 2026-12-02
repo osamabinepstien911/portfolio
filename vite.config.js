@@ -55,6 +55,14 @@ function devEmailApiPlugin() {
               return;
             }
 
+            const recipient = env.CONTACT_EMAIL;
+
+            if (!recipient) {
+              res.writeHead(500);
+              res.end(JSON.stringify({ success: false, error: 'CONTACT_EMAIL is not set in .env' }));
+              return;
+            }
+
             const cleanEmail =
               senderEmail && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(senderEmail.trim())
                 ? senderEmail.trim()
@@ -103,7 +111,7 @@ function devEmailApiPlugin() {
                   <div class="field-label">Message Payload</div>
                   <div class="message-box">${safeMessage}</div>
                   <div class="footer">
-                    Dispatched from Dinesh Portfolio Beacon • ${new Date().toUTCString()}
+                    Dispatched from MD Minhaj Portfolio • ${new Date().toUTCString()}
                   </div>
                 </div>
               </body>
@@ -112,7 +120,7 @@ function devEmailApiPlugin() {
 
             const emailPayload = {
               from: 'Portfolio Contact <onboarding@resend.dev>',
-              to: ['itsdinesh036@gmail.com'],
+              to: [recipient],
               subject: `[Portfolio Inquiry] ${senderName.trim()}`,
               html: emailHtml,
               text: `Name: ${senderName}\nEmail: ${cleanEmail || 'Not provided'}\n\nMessage:\n${senderMessage}`,
