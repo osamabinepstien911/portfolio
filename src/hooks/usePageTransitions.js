@@ -106,19 +106,10 @@ export default function usePageTransitions({ isActive }) {
         }
       },
       onDown: () => {
-        // onDown = user scrolled up / swiped down (intent to move backward)
-        if (isNavigating.current || isModalOrMenuOpen()) return;
-
-        const isHero = location.pathname === '/';
-        if (isHero) return; // Cannot go backward from Hero
-
-        const scrollY = window.scrollY || document.documentElement.scrollTop;
-        const atTop = scrollY <= 8;
-
-        // On inner content pages, only transition to previous section when resting at top
-        if (atTop) {
-          transitionTo('prev');
-        }
+        // Scrolling up should always feel like normal, continuous scrolling.
+        // Do not auto-navigate to the previous route here: remounting the page
+        // at the top makes the site feel like it is refreshing instead of
+        // scrolling back. Backward navigation remains available via the navbar.
       }
     });
 

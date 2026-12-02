@@ -4,6 +4,8 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
 gsap.registerPlugin(ScrollTrigger);
+// Mobile browser chrome resize should not force ScrollTrigger to refresh mid-scroll.
+ScrollTrigger.config({ ignoreMobileResize: true });
 import Navbar from './Navbar';
 import CustomCursor from './CustomCursor';
 import usePageTransitions from '../hooks/usePageTransitions';

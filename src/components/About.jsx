@@ -1,4 +1,4 @@
-import profilePhoto from '../assets/MYphoto.jpeg';
+import aboutVisual from '../assets/about-abstract.jpg';
 import EngineeringTelemetry from './EngineeringTelemetry';
 import Timeline from './Timeline';
 import MaskedTitle from './MaskedTitle';
@@ -26,8 +26,8 @@ export default function About() {
           <div className="abstract-box hoverable gsap-reveal">
             <div className="about-photo-wrapper">
               <img
-                src={profilePhoto}
-                alt="MD Minhaj Uddin"
+                src={aboutVisual}
+                alt="Abstract cosmic artwork"
                 className="about-photo-img"
                 loading="eager"
               />

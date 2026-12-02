@@ -34,13 +34,15 @@ export function resetLenis() {
 export function useLenis() {
   useEffect(() => {
     const lenis = new Lenis({
-      duration: 1.2,
-      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-      direction: 'vertical',
-      gestureDirection: 'vertical',
-      smooth: true,
-      smoothTouch: false,
-      touchMultiplier: 2,
+      // Lower lerp = silkier wheel/trackpad interpolation without feeling floaty.
+      lerp: 0.09,
+      smoothWheel: true,
+      syncTouch: false,
+      orientation: 'vertical',
+      gestureOrientation: 'vertical',
+      wheelMultiplier: 1,
+      touchMultiplier: 1.2,
+      autoResize: true,
     });
 
     globalLenis = lenis;
@@ -54,7 +56,7 @@ export function useLenis() {
     };
     
     gsap.ticker.add(update);
-    gsap.ticker.lagSmoothing(0);
+    // Keep GSAP's default lag smoothing: disabling it makes scroll jump after dropped frames.
 
     return () => {
       if (globalLenis === lenis) {
